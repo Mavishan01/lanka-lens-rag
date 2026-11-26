@@ -1,0 +1,118 @@
+[
+  {
+    "id": "cv-001",
+    "name": "Dambana Vedda Village",
+    "category": "cultural_village",
+    "district": "Badulla",
+    "latitude": 7.2167,
+    "longitude": 81.1167,
+    "entrance_fee_lkr": 10000,
+    "best_season": "January-September",
+    "accessibility": "Road access available; guided village visit recommended",
+    "community_type": "Vedda Indigenous Community",
+    "traditional_activities": [
+      "Traditional hunting demonstrations",
+      "forest walks",
+      "honey collection",
+      "indigenous music and dance"
+    ],
+    "description": "Dambana is the best-known settlement associated with Sri Lanka’s indigenous Vedda community, located near Mahiyanganaya in Uva Province. It is important because it offers a rare opportunity to learn about the island’s original forest-dwelling people, their traditions, and their cultural heritage. For foreign visitors, Dambana is more of a cultural experience than a typical tourist attraction. Respectful behavior is essential, and tours should support the community ethically rather than treat local life as entertainment.",
+    "images": [
+      "dambana_1.jpg",
+      "dambana_2.jpg"
+    ]
+  },
+  {
+    "id": "cv-002",
+    "name": "Hiriwadunna Village Tour",
+    "category": "cultural_village",
+    "district": "Anuradhapura",
+    "latitude": 8.0375,
+    "longitude": 80.756,
+    "entrance_fee_lkr": 7000,
+    "best_season": "Dec-Apr",
+    "accessibility": "Easy road access; village activities require short walks",
+    "community_type": "Traditional Farming Village",
+    "traditional_activities": [
+      "Bullock cart ride",
+      "canoe ride",
+      "paddy cultivation",
+      "chena farming",
+      "village cooking"
+    ],
+    "description": "Hiriwadunna is a rural village near Habarana that is widely used for cultural village tours. Visitors usually experience a mix of bullock-cart rides, walking through paddy fields, catamaran or canoe rides on a reservoir, and home-style Sri Lankan meals. This tour is useful for foreigners who want to see everyday village life in the dry zone rather than only monuments and wildlife. It is usually a short drive from the Sigiriya–Habarana area, making it an easy half-day or full-day cultural add-on.",
+    "images": [
+      "hiriwadunna_1.jpg",
+      "hiriwadunna_2.jpg"
+    ]
+  },
+  {
+    "id": "cv-003",
+    "name": "Habarana Village Tour",
+    "category": "cultural_village",
+    "district": "Anuradhapura",
+    "latitude": 8.034,
+    "longitude": 80.75,
+    "entrance_fee_lkr": 15000,
+    "best_season": "May-Sep",
+    "accessibility": "Accessible by road; suitable for families and groups",
+    "community_type": "Traditional Farming Village",
+    "traditional_activities": [
+      "Bullock cart ride",
+      "catamaran ride",
+      "paddy field visit",
+      "pottery",
+      "cooking demonstrations"
+    ],
+    "description": "Habarana is a major base for village tours because it is close to Sigiriya, Minneriya, and other central cultural sites. Village tours here usually highlight agricultural life, reservoir landscapes, small farming communities, and traditional transport such as bullock carts. For foreign visitors, Habarana is attractive because it gives easy access to both cultural heritage and nature-based activities. A village tour in this area is often combined with local cooking, farm visits, and quiet countryside scenery.",
+    "images": [
+      "habarana_1.jpg",
+      "habarana_2.jpg"
+    ]
+  },
+  {
+    "id": "cv-004",
+    "name": "Matale Spice Garden",
+    "category": "cultural_village",
+    "district": "Matale",
+    "latitude": 7.4675,
+    "longitude": 80.623,
+    "entrance_fee_lkr": 0,
+    "best_season": "Year-round",
+    "accessibility": "Direct road access; wheelchair accessible areas available",
+    "community_type": "Spice Farming Community",
+    "traditional_activities": [
+      "Guided spice garden tour",
+      "Ayurvedic herb demonstrations",
+      "spice processing"
+    ],
+    "description": "Matale Spice Garden, often called the National Spice Garden, is a popular educational stop in central Sri Lanka. It showcases many of the spices and herbs associated with Sri Lankan cooking and traditional plant use, including cinnamon, cardamom, clove, pepper, ginger, and nutmeg. For foreign visitors, it is a useful place to understand why Sri Lanka became famous historically for spices. Guided tours are commonly available, and the site is often visited on the way between Kandy and Dambulla or Sigiriya.",
+    "images": [
+      "spice_garden_1.jpg",
+      "spice_garden_2.jpg"
+    ]
+  },
+  {
+    "id": "cv-005",
+    "name": "Meemure Village Experience",
+    "category": "cultural_village",
+    "district": "Kandy",
+    "latitude": 7.4667,
+    "longitude": 80.8333,
+    "entrance_fee_lkr": 3000,
+    "best_season": "Jun-Sep",
+    "accessibility": "Mountain road access; last section requires careful travel",
+    "community_type": "Traditional Hill Country Village",
+    "traditional_activities": [
+      "Rice farming",
+      "village trekking",
+      "traditional cooking",
+      "handicrafts"
+    ],
+    "description": "Meemure is a remote village in the Knuckles Mountain Range area, near the border of Kandy and Matale districts. It is known for its isolated setting, mountain scenery, paddy fields, and traditional rural lifestyle. For foreign visitors, Meemure is best for trekking, nature, and cultural immersion rather than conventional sightseeing. Access is more difficult than for most tourist sites, so travelers should plan transportation carefully and expect a rustic, off-the-beaten-path experience.",
+    "images": [
+      "meemure_1.jpg",
+      "meemure_2.jpg"
+    ]
+  }
+]

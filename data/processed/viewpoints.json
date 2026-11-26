@@ -1,0 +1,18 @@
+[
+  {
+    "id": "vp-001",
+    "name": "Lipton's Seat",
+    "category": "viewpoint",
+    "district": "Badulla",
+    "latitude": 6.7333,
+    "longitude": 81.0333,
+    "entrance_fee_lkr": 500,
+    "best_season": "March-August",
+    "accessibility": "Road access available; final section may require walking",
+    "description": "Lipton’s Seat is a scenic viewpoint near Haputale in Sri Lanka’s hill country. It is named after tea planter Sir Thomas Lipton, who is associated with the tea estates in this area and reportedly used the viewpoint to survey his plantations. For tourists, the main attraction is the wide panoramic view over tea country and several provinces on clear days. It is especially rewarding in the early morning, when mist can create a dramatic hill-country scene.",
+    "images": [
+      "liptons_seat_1.jpg",
+      "liptons_seat_2.jpg"
+    ]
+  }
+]

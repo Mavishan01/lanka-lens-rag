@@ -1,0 +1,107 @@
+[
+  {
+    "id": "ua-001",
+    "name": "Colombo Lotus Tower",
+    "category": "urban_activity",
+    "district": "Colombo",
+    "latitude": 6.9271,
+    "longitude": 79.8612,
+    "entrance_fee_lkr": 5000,
+    "best_season": "Year-round",
+    "accessibility": "Direct road access; elevator access available to observation decks",
+    "facilities": [
+      "Restaurants",
+      "viewing decks",
+      "digital displays"
+    ],
+    "description": "Colombo Lotus Tower, also called Nelum Kuluna, is Sri Lanka’s tallest tower and one of Colombo’s most recognizable landmarks. It stands about 356 meters high and opened to the public in 2022 as a telecommunications and sightseeing tower. Foreign visitors come mainly for the observation views, night lighting, and city panoramas over Colombo and Beira Lake. It is a modern attraction, so it contrasts strongly with Colombo’s colonial and historic sites.",
+    "images": [
+      "lotus_tower_1.jpg",
+      "lotus_tower_2.jpg"
+    ]
+  },
+  {
+    "id": "ua-002",
+    "name": "Galle Face Green",
+    "category": "urban_activity",
+    "district": "Colombo",
+    "latitude": 6.9271,
+    "longitude": 79.8425,
+    "entrance_fee_lkr": 0,
+    "best_season": "Nov-Apr",
+    "accessibility": "Easy road access; wheelchair accessible promenade",
+    "facilities": [
+      "Food stalls",
+      "walking paths",
+      "ocean view"
+    ],
+    "description": "Galle Face Green is Colombo’s famous oceanfront promenade and open public space. It was laid out in 1859 during the British period and has long been used for recreation, gatherings, and seaside walks. For tourists, it is one of the best places in Colombo to enjoy sunset, street food, and the city’s coastal atmosphere. It is open to the public and has no entry fee, making it an easy stop for both locals and foreigners.",
+    "images": [
+      "galle_face_1.jpg",
+      "galle_face_2.jpg"
+    ]
+  },
+  {
+    "id": "ua-003",
+    "name": "Independence Square",
+    "category": "urban_activity",
+    "district": "Colombo",
+    "latitude": 6.9022,
+    "longitude": 79.8686,
+    "entrance_fee_lkr": 0,
+    "best_season": "Year-round",
+    "accessibility": "Easy road access; walking paths available",
+    "facilities": [
+      "Gardens",
+      "walking areas",
+      "restaurants",
+      "cafes"
+    ],
+    "description": "Independence Square in Colombo is a national monument that commemorates Sri Lanka’s independence from British rule in 1948. The centerpiece is Independence Memorial Hall, a symbolic and architectural landmark in the Cinnamon Gardens area. Foreign visitors usually come here for photos, walking, and a quiet look at modern Sri Lankan national identity. It is also a useful stop for understanding the country’s transition from colonial rule to self-governance.",
+    "images": [
+      "independence_square_1.jpg",
+      "independence_square_2.jpg"
+    ]
+  },
+  {
+    "id": "ua-004",
+    "name": "Dutch Hospital Shopping Precinct",
+    "category": "urban_activity",
+    "district": "Colombo",
+    "latitude": 6.9321,
+    "longitude": 79.8428,
+    "entrance_fee_lkr": 0,
+    "best_season": "Year-round",
+    "accessibility": "Easy road access; pedestrian-friendly area",
+    "facilities": [
+      "Restaurants",
+      "cafes",
+      "boutiques"
+    ],
+    "description": "The Dutch Hospital Shopping Precinct is one of the oldest surviving colonial buildings in Colombo Fort. It was originally a 17th-century Dutch hospital and has since been restored and converted into a shopping and dining area. For foreigners, this is a good place to combine heritage, restaurants, and souvenir shopping in one stop. Its preserved colonial architecture gives visitors a sense of old Colombo while still offering a comfortable modern visitor experience.",
+    "images": [
+      "dutch_hospital_1.jpg",
+      "dutch_hospital_2.jpg"
+    ]
+  },
+  {
+    "id": "ua-005",
+    "name": "Port City Colombo",
+    "category": "urban_activity",
+    "district": "Colombo",
+    "latitude": 6.939,
+    "longitude": 79.845,
+    "entrance_fee_lkr": 0,
+    "best_season": "Year-round",
+    "accessibility": "Accessible by road; pedestrian areas available",
+    "facilities": [
+      "Promenade",
+      "leisure areas"
+    ],
+    "description": "Port City Colombo is a major reclaimed-land development project beside the Colombo seafront. It was created on reclaimed land and is planned as a large mixed-use urban and financial district for the future city expansion. Foreign visitors often view it as a symbol of modern Colombo and large-scale urban development. Since it is still evolving, some parts may feel like a construction or transition zone rather than a fully finished tourist precinct.",
+    "images": [
+      "port_city_1.jpg",
+      "port_city_2.jpg"
+    ]
+  }
+]

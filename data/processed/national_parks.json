@@ -1,0 +1,99 @@
+[
+  {
+    "id": "np-001",
+    "name": "Horton Plains National Park",
+    "category": "national_park",
+    "district": "Nuwara Eliya",
+    "latitude": 6.8113,
+    "longitude": 80.7879,
+    "entrance_fee_lkr": 20000,
+    "best_season": "January-March",
+    "accessibility": "Road access to Horton Plains; trekking required",
+    "area_sq_km": 31.6,
+    "key_species": [
+      "Sambar Deer",
+      "Sri Lankan Leopard",
+      "endemic birds like the Sri Lanka Blue Magpie and Dull-blue Flycatcher"
+    ],
+    "conservation_status": "Holds an IUCN Category II status as a protected area and was declared a UNESCO World Heritage Site in 2010 as part of the Central Highlands of Sri Lanka",
+    "description": "Horton Plains National Park is a highland protected area in Sri Lanka’s central hills, in the Nuwara Eliya District. It was declared a wildlife sanctuary in 1969 and became a national park in 1988; it is known for montane grassland, cloud forest, and cool, windy weather at high elevation. Its best-known viewpoint is World’s End, a dramatic cliff with steep drop-offs, along with Baker’s Falls. Foreign visitors should bring warm clothing, start early to avoid mist, and stay on marked trails because the park’s weather can change quickly.",
+    "images": [
+      "central_highlands_1.jpg",
+      "central_highlands_2.jpg"
+    ]
+  },
+  {
+    "id": "np-002",
+    "name": "Sinharaja Forest Reserve",
+    "category": "national_park",
+    "district": "Ratnapura, Galle, Matara",
+    "latitude": 6.4569,
+    "longitude": 80.5369,
+    "entrance_fee_lkr": 1700,
+    "best_season": "January-March, August to September",
+    "accessibility": "Road access; guided trekking required",
+    "area_sq_km": 88.64,
+    "key_species": [
+      "endemic trees",
+      "birds",
+      "mammals",
+      "butterflies",
+      "insects",
+      "reptiles",
+      "rare amphibians"
+    ],
+    "conservation_status": "National Heritage Wilderness Area, a UNESCO Biosphere Reserve, a World Heritage Site",
+    "description": "Sinharaja is Sri Lanka’s last major area of primary tropical rainforest and a UNESCO World Heritage Site. It lies in the southwest wet zone and is internationally important for biodiversity, especially because of its very high levels of endemic species. The reserve protects rare trees, birds, reptiles, butterflies, and mammals that are found only in Sri Lanka. For foreign visitors, this is one of the best places in the country for guided rainforest trekking, birdwatching, and learning about tropical conservation.",
+    "images": [
+      "sinharaja_1.jpg",
+      "sinharaja_2.jpg"
+    ]
+  },
+  {
+    "id": "np-003",
+    "name": "Yala National Park",
+    "category": "national_park",
+    "district": "Hambantota, Monaragala",
+    "latitude": 6.3483,
+    "longitude": 81.5933,
+    "entrance_fee_lkr": 15000,
+    "best_season": "February-July",
+    "accessibility": "Road access; jeep safari required",
+    "area_sq_km": 979,
+    "key_species": [
+      "Sri Lankan leopard",
+      "Sri Lankan sloth bear",
+      "Asian elephant",
+      "wild water buffalo",
+      "the mugger crocodile"
+    ],
+    "conservation_status": "Legally protected under Sri Lanka’s Flora and Fauna Protection Ordinance and managed by the Department of Wildlife Conservation",
+    "description": "Yala National Park is Sri Lanka’s second-largest national park and one of its most visited wildlife destinations. It covers about 979 square kilometers in the southeast and is well known for elephants, leopards, birds, and a mix of dry forest, wetlands, and coastal ecosystems. The park was first designated as a wildlife sanctuary in 1900 and later became a national park in 1938. Foreign visitors usually go on jeep safaris, and early morning or late afternoon visits offer the best chance of seeing wildlife in cooler conditions.",
+    "images": [
+      "yala_1.jpg",
+      "yala_2.jpg"
+    ]
+  },
+  {
+    "id": "np-004",
+    "name": "Wilpattu National Park",
+    "category": "national_park",
+    "district": "Puttalam",
+    "latitude": 8.545,
+    "longitude": 80.05,
+    "entrance_fee_lkr": 5000,
+    "best_season": "February-October",
+    "accessibility": "Requires safari vehicle; park roads are unpaved",
+    "area_sq_km": 1317,
+    "key_species": [
+      "Sri Lankan Leopard",
+      "Sri Lankan Sloth Bear",
+      "the Asian Elephant"
+    ],
+    "description": "Wilpattu National Park is Sri Lanka’s largest national park and one of its oldest protected areas. It is famous for its natural lakes, called willus, as well as leopards, elephants, and a quieter safari experience than some better-known parks. For foreign visitors, Wilpattu is ideal for wildlife viewing in a more spacious and less crowded setting. It is best visited on a proper safari with a guide, and the dry season usually improves the chances of seeing animals near water.",
+    "images": [
+      "wilpattu_1.jpg",
+      "wilpattu_2.jpg"
+    ]
+  }
+]

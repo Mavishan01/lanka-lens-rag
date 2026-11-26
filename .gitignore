@@ -1,0 +1,63 @@
+# Python bytecode and test/tool caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+.hypothesis/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# Environment files and local secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Generated vector stores and downloaded ML caches
+vectorstore/chroma_text/
+vectorstore/chroma_images/
+**/.cache/
+.cache/
+.huggingface/
+
+# Local databases, exports, and runtime output
+*.db
+*.sqlite
+*.sqlite3
+*.log
+logs/
+data/testdata/
+
+# Generated dataset consumed by the application
+!data/
+!data/processed/
+!data/processed/*.json
+
+# Streamlit local configuration
+.streamlit/secrets.toml
+
+# Editors and operating-system files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Build/package artifacts
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/

@@ -1,0 +1,102 @@
+[
+  {
+    "id": "ba-001",
+    "name": "Arugam Bay",
+    "category": "beach",
+    "district": "Ampara",
+    "latitude": 6.85,
+    "longitude": 81.8333,
+    "entrance_fee_lkr": 0,
+    "best_season": "May-September",
+    "accessibility": "Road access; beach and surfing spots are walkable",
+    "activities": [
+      "Stand-up paddleboarding (SUP)",
+      "flatwater kayaking",
+      "kitesurfing",
+      "guided eco-safaris through nearby lagoons."
+    ],
+    "water_condition": "The ocean is primarily a surf destination. Main Point typically sees surf heights ranging between 2 to 6+ feet with variable periods depending on the day.",
+    "description": "Arugam Bay is a coastal town in Sri Lanka’s Eastern Province and one of the country’s best-known surfing destinations. It is especially famous for long right-hand point breaks, and the main surf season is generally from April to October. For foreign visitors, Arugam Bay offers a relaxed beach atmosphere, simple guesthouses, seafood, and access to nearby wildlife areas such as Kumana and Yala. Outside the surf season, conditions are quieter, and some businesses may reduce operations, so planning ahead is useful.",
+    "images": [
+      "arugam_bay_1.jpg",
+      "arugam_bay_2.jpg"
+    ]
+  },
+  {
+    "id": "ba-002",
+    "name": "Mirissa Beach",
+    "category": "beach",
+    "district": "Matara",
+    "latitude": 5.95,
+    "longitude": 80.4667,
+    "entrance_fee_lkr": 0,
+    "best_season": "December-March",
+    "accessibility": "Road access; beach walkable",
+    "activities": [
+      "Whale watching",
+      "snorkeling with sea turtles",
+      "climbing Parrot Rock for panoramic views",
+      "catching sea waves",
+      "hiking up to the famous Coconut Tree Hill"
+    ],
+    "water_condition": "Sitting comfortably between 27°C and 29°C, the water is warm enough for swimming year-round without a wetsuit.",
+    "description": "Mirissa Beach is one of Sri Lanka’s most popular south-coast beach destinations. It is known for its crescent-shaped shoreline, surfing, sunsets, and especially whale watching, with blue whales and sperm whales commonly seen offshore during the season from about November to April. Foreign visitors often combine beach time with early-morning whale watching trips from Mirissa Harbour. The area also attracts travelers looking for seafood, small cafés, and viewpoints such as Coconut Tree Hill, making it a very convenient stop for a coastal holiday.",
+    "images": [
+      "mirissa_1.jpg",
+      "mirissa_2.jpg"
+    ]
+  },
+  {
+    "id": "ba-003",
+    "name": "Nilaveli Beach",
+    "category": "beach",
+    "district": "Trincomalee",
+    "latitude": 8.6933,
+    "longitude": 81.1897,
+    "entrance_fee_lkr": 0,
+    "best_season": "April-October",
+    "accessibility": "Direct road access; beach facilities available",
+    "description": "Nilaveli Beach is a long east-coast beach near Trincomalee in the Eastern Province. It is known for soft pale sand, calm blue water, and easy access to Pigeon Island National Park for snorkeling and diving. Foreign visitors usually come for swimming, boat trips, snorkeling, and a quieter beach atmosphere than some of Sri Lanka’s busier south-coast beaches. It is one of the country’s better choices for a relaxed seaside stay.",
+    "images": [
+      "nilaveli_beach_1.jpg",
+      "nilaveli_beach_2.jpg"
+    ]
+  },
+  {
+    "id": "ba-004",
+    "name": "Unawatuna Beach",
+    "category": "beach",
+    "district": "Galle",
+    "latitude": 6.01,
+    "longitude": 80.249,
+    "entrance_fee_lkr": 0,
+    "best_season": "December-April",
+    "accessibility": "Easy road access; tourist facilities available",
+    "activities": [
+      "swimming",
+      "snorkeling",
+      "coral reefs"
+    ],
+    "description": "Unawatuna Beach is a popular south-coast beach near Galle, shaped like a sheltered bay. It is well known for swimming, snorkeling, diving, and its reef-protected waters, which make it more suitable for beach leisure than many open-ocean beaches. Foreign visitors often combine Unawatuna with Galle Fort, since the two are very close. The beach has restaurants, dive centers, and a lively but manageable tourist scene, especially in the high season.",
+    "images": [
+      "unawatuna_1.jpg",
+      "unawatuna_2.jpg"
+    ]
+  },
+  {
+    "id": "ba-005",
+    "name": "Pasikuda Beach",
+    "category": "beach",
+    "district": "Batticaloa",
+    "latitude": 7.9333,
+    "longitude": 81.5667,
+    "entrance_fee_lkr": 0,
+    "best_season": "April-September",
+    "accessibility": "Direct road access; resort facilities available",
+    "description": "Pasikuda Beach on Sri Lanka’s east coast is famous for its very shallow, calm waters. The reef shelves gently, so visitors can walk far into the sea while the water remains relatively shallow, making it one of the island’s safest beaches for families. Foreign visitors often choose Pasikuda for swimming, relaxed resort stays, and warm turquoise water. It is especially attractive for those who want a peaceful beach rather than a surf beach.",
+    "images": [
+      "pasikuda_1.jpg",
+      "pasikuda_2.jpg"
+    ]
+  }
+]

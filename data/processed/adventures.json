@@ -1,0 +1,108 @@
+[
+  {
+    "id": "ad-001",
+    "name": "Kitulgala White Water Rafting",
+    "category": "adventure",
+    "district": "Kegalle",
+    "latitude": 6.9897,
+    "longitude": 80.4175,
+    "entrance_fee_lkr": 8000,
+    "best_season": "May-Sep",
+    "accessibility": "Road access available; activity starts from adventure camps near the river",
+    "duration": "2–3 hrs",
+    "safety_level": "Medium",
+    "description": "Kitulgala is Sri Lanka’s best-known white-water rafting destination and is especially popular for adventure travel. It lies on the Kelani River and is surrounded by rainforest scenery, making it one of the island’s top outdoor activity areas. For foreign visitors, the main attraction is rafting on rapids of varying difficulty, usually with guides and safety equipment provided by operators. Kitulgala is also known for nature, birdlife, and a humid wet-zone landscape, so visitors should expect an active, rain-forest setting.",
+    "images": [
+      "kitulgala_rafting_1.jpg",
+      "kitulgala_rafting_2.jpg"
+    ]
+  },
+  {
+    "id": "ad-002",
+    "name": "Flying Ravana Zipline",
+    "category": "adventure",
+    "district": "Badulla",
+    "latitude": 6.8708,
+    "longitude": 81.055,
+    "entrance_fee_lkr": 5000,
+    "best_season": "Jan-Apr",
+    "accessibility": "Accessible by road from Ella; short walk to activity areas",
+    "duration": "45 to 90 seconds",
+    "safety_level": "Low–Medium",
+    "description": "Flying Ravana is Sri Lanka’s famous zipline attraction in Ella, near Little Adam’s Peak. It is known as the country’s first mega zipline and offers wide hill-country views over tea estates and valleys. Foreign visitors go here for adventure, scenery, and easy access from Ella town. It is a short but memorable experience, and it works best as part of a broader Ella sightseeing trip that may also include Little Adam’s Peak and Ella Gap.",
+    "images": [
+      "flying_ravana_1.jpg",
+      "flying_ravana_2.jpg"
+    ]
+  },
+  {
+    "id": "ad-003",
+    "name": "Knuckles Mountain Range Trekking",
+    "category": "adventure",
+    "district": "Kandy",
+    "latitude": 7.462,
+    "longitude": 80.8,
+    "entrance_fee_lkr": 1000,
+    "best_season": "Jan-Mar",
+    "accessibility": "Road access to trailheads; trekking required",
+    "duration": "5–10 hrs",
+    "safety_level": "Medium–High",
+    "description": "The Knuckles Mountain Range is a UNESCO World Heritage natural area in central Sri Lanka, between Kandy and Matale. It is famous for misty peaks, cloud forests, grasslands, waterfalls, and exceptional biodiversity, including many endemic species. For foreign trekkers, Knuckles is one of Sri Lanka’s best hiking areas, but routes can be challenging and often require a guide. It is ideal for visitors who want a quieter, more wilderness-focused trekking experience than the island’s better-known tourist trails.",
+    "images": [
+      "knuckles_trekking_1.jpg",
+      "knuckles_trekking_2.jpg"
+    ]
+  },
+  {
+    "id": "ad-004",
+    "name": "Pigeon Island Scuba Diving",
+    "category": "adventure",
+    "district": "Trincomalee",
+    "latitude": 8.72,
+    "longitude": 81.195,
+    "entrance_fee_lkr": 4000,
+    "best_season": "Apr-Oct",
+    "accessibility": "Boat transfer required from Nilaveli beach",
+    "duration": "2–4 hrs",
+    "safety_level": "Medium",
+    "description": "Pigeon Island is one of Sri Lanka’s top marine tourism spots and is known for snorkeling and scuba diving. It is protected as part of a marine national park, with coral reef ecosystems and clear water conditions that attract divers. Foreign visitors usually come for reef life, warm water, and underwater visibility, especially during the calmer periods of the year. Because it is a protected marine area, responsible behavior is important, including avoiding contact with coral and marine life.",
+    "images": [
+      "diving_1.jpg",
+      "diving_2.jpg"
+    ]
+  },
+  {
+    "id": "ad-005",
+    "name": "Dambulla Hot Air Ballooning",
+    "category": "adventure",
+    "district": "Matale",
+    "latitude": 7.8567,
+    "longitude": 80.6517,
+    "entrance_fee_lkr": 50000,
+    "best_season": "Nov-Apr",
+    "accessibility": "Road access available; early morning launch site",
+    "duration": "1 hr",
+    "safety_level": "Medium",
+    "description": "Hot air ballooning around Dambulla is a scenic early-morning activity over the Cultural Triangle, often with views of paddy fields, lakes, villages, and sometimes Sigiriya in the distance. Flights usually operate in the drier, calmer season and are weather dependent. For foreign visitors, this is a premium experience rather than a casual activity, so booking in advance is important. The main appeal is the sunrise atmosphere and the aerial view of Sri Lanka’s cultural landscape.",
+    "images": [
+      "balloon_1.jpg",
+      "balloon_2.jpg"
+    ]
+  },
+  {
+    "id": "ad-006",
+    "name": "Nine Arches Bridge",
+    "category": "adventure",
+    "district": "Badulla",
+    "latitude": 6.8758,
+    "longitude": 81.06,
+    "entrance_fee_lkr": 0,
+    "best_season": "Jan-Apr",
+    "accessibility": "Road access to Ella; short walking trail to viewpoint",
+    "description": "The Nine Arches Bridge is a famous colonial-era railway viaduct in Ella, in Sri Lanka’s Uva Province. It was built in the early 20th century and is known for its nine stone arches and scenic setting above a forested valley. Foreign visitors come mainly to see the train crossing the bridge and to take photos from nearby viewpoints. It is often called the “Bridge in the Sky,” and it remains an active railway structure on the Badulla line.",
+    "images": [
+      "nine_arch_bridge_1.jpg",
+      "nine_arch_bridge_2.jpg"
+    ]
+  }
+]
